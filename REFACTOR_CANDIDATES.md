@@ -19,8 +19,3 @@ edit; gates stay green.
 Uses `s.role` (owner/writer/reader) correctly as the FILE_SHARING grant-role, not
 a principal (core_concepts §11) — left intact. No `.principal` read (RENAME-SM-1
 does **not** affect this repo). No `kernel`. `main.tsx` dev-only. Conformant.
-
-## SDK-version skew (record only)
-
-Pins `@immediately-run/sdk` at **`0.2.8`** (oldest fleet tier). Coordinated bump
-owed; do not bump here.
